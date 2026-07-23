@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Discord-Verified-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord Verified">
   <img src="https://img.shields.io/badge/modules-31-8b5cf6?style=flat-square" alt="31 modules">
   <img src="https://img.shields.io/badge/languages-9-06b6d4?style=flat-square" alt="9 languages">
-  <img src="https://img.shields.io/badge/status-online-22c55e?style=flat-square" alt="Status online">
+  <a href="https://discord.gg/aegix"><img src="https://img.shields.io/discord/1516414504236224582?style=flat-square&logo=discord&logoColor=white&label=community&color=5865F2" alt="Discord community"></a>
   <a href="https://github.com/trxxst/aegix/stargazers"><img src="https://img.shields.io/github/stars/trxxst/aegix?style=flat-square&color=f5c542" alt="GitHub stars"></a>
 </p>
 
