@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Discord security and community, in one bot.</b><br>
-  AntiNuke, AntiRaid, auto-recovery, verification, moderation and 31 modules, all managed from a live web dashboard.
+  Real-time defense, automatic recovery, and 31 modules, all run from a live web dashboard.
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://aegix.wtf"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://aegix.wtf/invite"><b>Add to Discord</b></a> &nbsp;·&nbsp;
-  <a href="https://aegix.wtf/demo"><b>Live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://aegix.wtf/docs"><b>Docs</b></a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/aegix"><b>Support server</b></a>
+  <a href="https://aegix.wtf/invite"><b>➕ Add to Discord</b></a> &nbsp;·&nbsp;
+  <a href="https://aegix.wtf"><b>🌐 Website</b></a> &nbsp;·&nbsp;
+  <a href="https://aegix.wtf/demo"><b>▶️ Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://aegix.wtf/docs"><b>📚 Docs</b></a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/aegix"><b>💬 Support</b></a>
 </p>
 
 <p align="center">
@@ -31,34 +31,11 @@
 
 ---
 
-## Contents
+## Why Aegix
 
-- [What is Aegix?](#what-is-aegix)
-- [One bot, not three](#one-bot-not-three)
-- [Features](#features)
-- [The dashboard](#the-dashboard)
-- [Get started](#get-started)
-- [Built with](#built-with)
-- [Trust & transparency](#trust--transparency)
-- [Links](#links)
+Most servers run a security bot **and** a moderation bot **and** a utility bot, then juggle three dashboards and three bills. Aegix is all of it in one verified bot.
 
----
-
-## What is Aegix?
-
-Aegix is a Discord bot that treats security and community as one problem instead of two. Most servers run a security bot *and* a utility bot *and* a moderation bot, then juggle three dashboards and three billing pages. Aegix collapses all of that into a single verified bot with one control panel.
-
-The security side is audit-log driven, so it reacts the moment something destructive happens: it maps every dangerous action to the member who did it, trips a punishment once a threshold is crossed, and can automatically rebuild what was destroyed. The community side handles the day-to-day: tickets, invite tracking, giveaways, reaction roles, stats and more.
-
-Everything is configured from a real-time web dashboard. No editing config files, no memorizing command syntax.
-
-<p align="center">
-  <img src="assets/modules.png" alt="Aegix - all systems" width="100%">
-</p>
-
----
-
-## One bot, not three
+The security engine is audit-log driven, so it reacts the instant something destructive happens: it ties every dangerous action to the member who did it, trips a punishment once a threshold is crossed, and rebuilds what was destroyed. The community side handles everyday life in the server: tickets, invites, giveaways, reaction roles, voice rooms and more. All of it is configured from a real-time web dashboard, with no config files and no command syntax to memorize.
 
 | Running a server the old way | With Aegix |
 | --- | --- |
@@ -69,44 +46,51 @@ Everything is configured from a real-time web dashboard. No editing config files
 
 ---
 
-## Features
+## At a glance
+
+| Pillar | What it does |
+| --- | --- |
+| 🛡️ **Security** | AntiNuke, AntiRaid, panic mode, auto-lockdown, webhook defense, live security score |
+| ♻️ **Recovery** | Rebuilds deleted channels and roles, restores the server name and icon, member backup |
+| ✅ **Verification** | OAuth2 gate, alt detection, jail / quarantine |
+| 🔨 **Moderation** | Warn / mute / kick / ban cases, AutoMod, message logs, temp roles |
+| 🎉 **Community** | Tickets, invites, giveaways, reaction roles, voice rooms, stats, welcome, and more |
+
+<p align="center">
+  <img src="assets/modules.png" alt="Aegix - all systems" width="100%">
+</p>
+
+<details>
+<summary><b>Every module, explained</b></summary>
+
+<br>
 
 ### 🛡️ Security - audit-log driven
-Defense that reacts the instant something destructive happens.
-
 - **AntiNuke engine** - maps every destructive audit-log action to the executor, counts it in rolling per-action windows, and trips a punishment once a threshold is crossed.
 - **AntiRaid shield** - flags mass-joins, brand-new accounts, default avatars and suspicious username patterns in real time.
 - **Panic mode** - one command hard-locks the entire server during an active attack.
 - **Security Audit** - a live 0 to 100 grade of your configuration so you always know where the server is exposed.
 - **Auto-lockdown** - locks channels and pauses joins the moment a raid is detected, then lifts when the wave passes.
 - **Webhook defense** - detects and neutralizes hijacked or spam webhooks before they flood a channel.
-- **Trust & whitelist** - a protected list of members and bots that the security engine will never punish.
+- **Trust & whitelist** - a protected list of members and bots the security engine will never punish.
 
 ### ♻️ Recovery - auto-repair
-Undo the damage automatically, not hours later by hand.
-
 - **Channel & role recovery** - recreates channels and roles deleted during a nuke, restoring names and positions.
 - **Server restore** - rolls back a changed server name or icon as soon as the change is detected.
 - **Member backup** - backs up your member list so you can re-invite everyone after a catastrophic wipe.
 
 ### ✅ Verification - the gate
-Let real members in, keep alts and bots out.
-
 - **OAuth2 verification** - gate entry behind Discord OAuth with a clean, one-click flow.
 - **Alt detection** - same-IP correlation and minimum-account-age checks stop alt-account abuse.
 - **Jail / quarantine** - strips and snapshots a member's roles, drops them in a locked channel, and restores everything on release.
 
 ### 🔨 Moderation
-Day-to-day moderation, handled cleanly.
-
 - **Moderation cases** - warn, mute, kick, ban and timeout with a searchable case history.
 - **AutoMod** - configurable filters for spam, invites, mentions and banned content.
 - **Message logs** - full edit, delete and bulk-delete logging to a channel you choose.
 - **Temp roles** - grant roles that expire automatically after a set duration.
 
 ### 🎉 Community & engagement
-Grow the community you are protecting.
-
 - **Invite tracking** - real, fake, left and net invites with leaderboards, reward roles and a protected whitelist.
 - **Support tickets** - button-driven tickets with categories, claim/close, HTML transcripts and inactivity auto-close.
 - **Giveaways** - hosted giveaways with requirements, multiple winners and rerolls.
@@ -118,13 +102,29 @@ Grow the community you are protecting.
 - **Stats channels** - live member, online and boost counters surfaced right in the server and dashboard.
 - **Bump reminder & ghost-ping detection** - keep the server active and catch bad-faith pings.
 
-> Modules marked **PRO** (Backups, Role Menus, Tag Rewards, Status Rewards, Nitro Boost, Message Builder) unlock with a Pro subscription. Everything else is available on the free tier.
+</details>
+
+---
+
+## Free vs Pro
+
+Aegix is genuinely useful on the free tier. Pro unlocks the heavier community and utility modules.
+
+| Free forever | Pro unlocks |
+| --- | --- |
+| Full security suite: AntiNuke, AntiRaid, panic mode, auto-lockdown, webhook defense | Server backups |
+| Recovery: channel, role and server restore | Role menus |
+| Verification, alt detection, jail | Message builder |
+| Moderation cases, AutoMod, message logs, temp roles | Tag & status rewards |
+| Tickets, invites, giveaways, reaction roles, voice rooms, stats, welcome, suggestions, polls, social alerts, bump | Nitro boost tracking |
+
+See the full breakdown at [aegix.wtf/pricing](https://aegix.wtf/pricing).
 
 ---
 
 ## The dashboard
 
-Aegix ships with a full web dashboard so admins never have to touch a config file. Toggle modules, build embeds, wire reaction roles with a live preview, browse moderation cases and read your security score, all in real time.
+Aegix ships with a full web dashboard so admins never touch a config file. Toggle modules, build embeds, wire reaction roles with a live preview, browse moderation cases and read your security score, all in real time.
 
 <p align="center">
   <img src="assets/demo.gif" alt="Aegix dashboard demo" width="100%">
@@ -148,12 +148,12 @@ Full walkthrough in the [docs](https://aegix.wtf/docs).
 | --- | --- |
 | **Language** | TypeScript |
 | **Bot framework** | discord.js v14 |
+| **Dashboard** | Next.js + React |
 | **Database** | PostgreSQL + Drizzle ORM |
-| **Runtime** | Node.js |
 | **Auth** | Discord OAuth2 |
-| **Process management** | PM2 |
+| **Runtime & ops** | Node.js + PM2 |
 | **Testing** | Vitest |
-| **Localization** | Built-in i18n - 9 languages (English, French, German, Italian, Polish, Portuguese, Russian, Spanish, Turkish) |
+| **Localization** | Built-in i18n, 9 languages (English, French, German, Italian, Polish, Portuguese, Russian, Spanish, Turkish) |
 
 The architecture is event-driven: dedicated listeners for audit-log entries, member joins, message events and reaction changes feed a set of security and community engines, each with its own persistent store and per-guild configuration.
 
@@ -172,11 +172,12 @@ The architecture is event-driven: dedicated listeners for audit-log entries, mem
 | | |
 | --- | --- |
 | 🌐 Website | [aegix.wtf](https://aegix.wtf) |
-| 🤖 Add to Discord | [aegix.wtf/invite](https://aegix.wtf/invite) |
+| ➕ Add to Discord | [aegix.wtf/invite](https://aegix.wtf/invite) |
 | ▶️ Live demo | [aegix.wtf/demo](https://aegix.wtf/demo) |
 | 📚 Docs | [aegix.wtf/docs](https://aegix.wtf/docs) |
-| 💬 Support server | [discord.gg/aegix](https://discord.gg/aegix) |
+| 🧾 Commands | [aegix.wtf/commands](https://aegix.wtf/commands) |
 | 💸 Pricing | [aegix.wtf/pricing](https://aegix.wtf/pricing) |
+| 💬 Support server | [discord.gg/aegix](https://discord.gg/aegix) |
 
 ---
 
